@@ -397,21 +397,24 @@
         }
         .guide-links {
             margin-top: 16px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 10px;
         }
         .guide-links a {
             color: #34d399;
             background: rgba(16, 185, 129, 0.1);
             border: 1px solid rgba(16, 185, 129, 0.35);
-            padding: 8px 14px;
+            padding: 10px 14px;
             border-radius: 10px;
             font-size: 13px;
             font-weight: 700;
             text-decoration: none;
             transition: 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
         }
         .guide-links a:hover {
             background: rgba(16, 185, 129, 0.2);
