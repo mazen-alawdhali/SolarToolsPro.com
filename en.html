@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Tools Pro | Smart Solar Engineering Calculators</title>
+    
+    <meta name="description" content="Solar Tools Pro platform for sizing and designing smart solar energy systems, calculating required PV panels, and estimating Lithium and Lead-Acid battery capacity and runtime.">
+    <meta name="keywords" content="Solar Calculator, Solar Load Sizing, Solar Panels Calculator, Battery Runtime Calculator, Hybrid Solar System, DC Cable Sizing, Solar Tools Pro, Smart Solar Calculator">
+    <meta name="author" content="Mazen Alawdhali">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Solar Tools Pro | Smart Solar Engineering Calculators">
+    <meta property="og:description" content="Interactive engineering tools and technical guides for sizing and designing solar energy systems and battery banks.">
+    <meta property="og:image" content="https://solartoolspro.com/preview_v2.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter / X Large Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Solar Tools Pro | Smart Solar Engineering Calculators">
+    <meta name="twitter:description" content="Interactive engineering tools and technical guides for sizing and designing solar energy systems and battery banks.">
+    <meta name="twitter:image" content="https://solartoolspro.com/preview_v2.png">
+
+    <link rel="canonical" href="https://solartoolspro.com/en.html">
+    <link rel="alternate" hreflang="ar" href="https://solartoolspro.com/">
+    <link rel="alternate" hreflang="en" href="https://solartoolspro.com/en.html">
+    <link rel="alternate" hreflang="x-default" href="https://solartoolspro.com/">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Solar Tools Pro",
+      "url": "https://solartoolspro.com/en.html",
+      "description": "Comprehensive engineering platform for sizing and designing solar energy systems, batteries, and PV arrays.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Mazen Alawdhali"
+      }
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Solar Tools">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0f172a">
+
+    <style>
+        * { box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #0f172a; 
+            color: #ffffff; 
+            margin: 0; 
+            padding: 0;
+            line-height: 1.7;
+        }
+
+        /* الهيدر بنقائه الأصلي دون إعتام ثقيل للصورة */
+        header {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.25), rgba(30, 41, 59, 0.35)), url('header_balanced_sky_600w.webp') center/cover no-repeat;
+            border-bottom: 1px solid #334155;
+            padding: 25px 15px 20px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        .header-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .lang-btn {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #ffffff;
+            padding: 5px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: bold;
+            backdrop-filter: blur(5px);
+            transition: 0.2s;
+            z-index: 5;
+        }
+        [dir="ltr"] .lang-btn { left: auto; right: 14px; }
+        .lang-btn:hover { background: rgba(255, 255, 255, 0.25); }
+
+        /* إطار زجاجي شفاف يجمع الأيقونة والعنوان الرئيسي والفرعي لضمان الوضوح التام */
+        .site-title-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 16px;
+            padding: 16px 14px;
+            margin: 0 auto;
+            max-width: 600px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .main-logo-icon {
+            filter: drop-shadow(0 2px 8px rgba(16, 185, 129, 0.6));
+        }
+
+        h1.site-title {
+            font-size: 23px;
+            font-weight: 900;
+            color: #ffffff;
+            margin: 0;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+            line-height: 1.3;
+            text-align: center;
+        }
+
+        p.site-subtitle {
+            font-size: 13px;
+            color: #34d399;
+            margin: 0 auto;
+            max-width: 650px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 25px 15px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .section-header h2 {
+            font-size: 21px;
+            color: #ffffff;
+            margin: 0 0 6px 0;
+            font-weight: 800;
+        }
+
+        .section-header p {
+            font-size: 13px;
+            color: #f1f5f9;
+            margin: 0;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .tool-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.4);
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+            border-color: #10b981;
+            box-shadow: 0 15px 30px -5px rgba(16, 185, 129, 0.2);
+        }
+
+        .card-header-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .card-icon {
+            font-size: 32px;
+            line-height: 1;
+        }
+
+        .card-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        .card-brief {
+            font-size: 13.5px;
+            color: #34d399;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+
+        .card-desc {
+            font-size: 13.5px;
+            color: #ffffff;
+            margin: 0 0 14px 0;
+            line-height: 1.6;
+        }
+
+        .card-features-title {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #fbbf24;
+            margin: 0 0 8px 0;
+        }
+
+        .card-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+            font-size: 13.5px;
+            color: #ffffff;
+        }
+
+        .card-features li {
+            position: relative;
+            padding-inline-start: 18px;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .card-features li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        [dir="rtl"] .card-features li::before {
+            left: auto;
+            right: 0;
+        }
+
+        /* أزرار البطاقات بحجم متكافئ وعدم التفاف */
+        .card-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 16px;
+            border-radius: 12px;
+            font-size: 13.5px;
+            font-weight: 800;
+            text-decoration: none;
+            transition: 0.2s;
+            text-align: center;
+            margin-top: auto;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .btn-calc { background-color: #059669; color: #ffffff; }
+        .btn-calc:hover { background-color: #10b981; }
+
+        .btn-panels { background-color: #0284c7; color: #ffffff; }
+        .btn-panels:hover { background-color: #0369a1; }
+
+        .btn-battery { background-color: #0f172a; color: #10b981; border: 1.5px solid #10b981; }
+        .btn-battery:hover { background-color: rgba(16, 185, 129, 0.15); }
+
+        /* بنر المدونة البارز بخط متكافئ وعدم التفاف */
+        .blog-cta-banner {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            border: 1.5px solid #10b981;
+            border-radius: 20px;
+            padding: 25px 20px;
+            text-align: center;
+            margin-top: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+        .blog-cta-banner h3 {
+            font-size: 19px;
+            color: #ffffff;
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+        .blog-cta-banner p {
+            font-size: 13.5px;
+            color: #94a3b8;
+            margin-bottom: 16px;
+        }
+        .blog-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #059669, #10b981);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 18px;
+            border-radius: 14px;
+            font-size: 13.5px;
+            font-weight: 800;
+            box-shadow: 0 6px 18px rgba(16, 185, 129, 0.3);
+            transition: transform 0.2s;
+            white-space: nowrap;
+        }
+        .blog-cta-btn:hover {
+            transform: translateY(-3px);
+        }
+
+        footer {
+            background-color: #0f172a;
+            border-top: 1px solid #334155;
+            text-align: center;
+            padding: 30px 15px;
+            font-size: 13.5px;
+            color: #ffffff;
+            margin-top: 35px;
+        }
+
+        .footer-nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 15px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .footer-nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.2s;
+        }
+
+        .footer-nav a:hover {
+            color: #34d399;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.2s;
+            cursor: pointer;
+        }
+
+        .footer-links a:hover {
+            color: #10b981;
+        }
+
+        .guide-section {
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+        }
+        .guide-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 18px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+        }
+        .guide-card h3 {
+            font-size: 15.5px;
+            color: #38bdf8;
+            margin: 0 0 8px 0;
+            font-weight: 800;
+        }
+        .guide-card p {
+            font-size: 13.5px;
+            color: #e2e8f0;
+            margin: 0;
+            line-height: 1.7;
+        }
+        .guide-links {
+            margin-top: 16px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 10px;
+        }
+        .guide-links a {
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .guide-links a:hover {
+            background: rgba(16, 185, 129, 0.2);
+        }
+    </style>
+    <meta name="google-adsense-account" content="ca-pub-9780551626385647">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9780551626385647" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <header>
+        <button class="lang-btn" id="langBtn" onclick="switchToArabic()">AR</button>
+        <div class="header-container">
+            <div class="site-title-wrapper">
+                <svg class="main-logo-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/><path d="M9 12h6"/><path d="M12 9v6"/></svg>
+                <h1 class="site-title">Solar Tools Pro</h1>
+                <p class="site-subtitle">Comprehensive Engineering Platform for Solar Systems Design</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-header">
+            <h2>🛠️ Interactive Engineering Tools</h2>
+            <p>Select the appropriate tool for accurate and reliable engineering results</p>
+        </section>
+
+        <div class="tools-grid">
+            
+            <div class="tool-card">
+                <div>
+                    <div class="card-header-row">
+                        <span class="card-icon" style="display:inline-flex; align-items:center;"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></span>
+                        <h3 class="card-title">Smart Solar System Calculator</h3>
+                    </div>
+                    <p class="card-brief">Comprehensive engineering tool for designing and calculating solar systems and field loads.</p>
+                    <p class="card-desc">Smart Solar Calculator is a professional high-precision tool designed to help engineers, technicians, and users size and evaluate solar systems efficiently and reliably.</p>
+                    
+                    <div class="card-features-title">Key Features:</div>
+                    <ul class="card-features">
+                        <li>Offline Mode: Perform all field calculations in remote locations without network connection.</li>
+                        <li>Load, Battery & Smart DoD Guide: Accurate Ah/kWh sizing for Lithium and Lead-Acid with custom DoD guidance and real-time AC charger protection alerts (0.5C limit).</li>
+                        <li>Smart Assistant & Hybrid Systems: Load-first analysis flow, inverter sizing, MPPT current calculation, and generator/grid charging coordination.</li>
+                        <li>Commercial & Enterprise Section: High Voltage (HV) and 3-Phase support, expanded industrial charger ranges (50A–500A), and parallel inverter setups.</li>
+                        <li>Cable & Breaker Sizing (DC/AC): Copper cable gauge and breaker sizing based on distances and climate.</li>
+                        <li>Bilingual PDF Technical Reports: Export clean engineering reports with localized Arabic/English tables and engineer/client details.</li>
+                        <li>Bilingual Interface: Complete support for both Arabic and English.</li>
+                    </ul>
+                </div>
+                <a href="javascript:void(0)" onclick="openApp('https://calc.solartoolspro.com')" class="card-btn btn-calc">Open Smart Calculator ➔</a>
+            </div>
+
+            <div class="tool-card">
+                <div>
+                    <div class="card-header-row">
+                        <span class="card-icon" style="display:inline-flex; align-items:center;"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><path d="M12 3v18"/><path d="m3 3 18 18"/><path d="m21 3-18 18"/></svg></span>
+                        <h3 class="card-title">Solar Panels Calculator</h3>
+                    </div>
+                    <p class="card-brief">Specialized tool to calculate total required wattage and panel count for battery charging.</p>
+                    <p class="card-desc">Designed to provide engineers, technicians, and users with precise scientific estimation for solar PV arrays required to fully charge battery banks.</p>
+                    
+                    <div class="card-features-title">Key Features:</div>
+                    <ul class="card-features">
+                        <li>Flexible Units (kWh / Wh / Ah): Input battery capacity in your preferred unit linked dynamically with system voltage.</li>
+                        <li>Accurate Panel Count: Determine actual PV panel count needed for single batteries or full banks.</li>
+                        <li>Integrated DoD Rate: Accounts for actual discharge percentage (e.g., 80% or 90%) adapting panel count automatically.</li>
+                        <li>Total Power Calculation (Watt): Calculates required power for MPPT charge current and peak sun hours.</li>
+                        <li>Offline First: Lightweight interface working fully offline in Arabic and English.</li>
+                    </ul>
+                </div>
+                <a href="javascript:void(0)" onclick="openApp('https://panels.solartoolspro.com')" class="card-btn btn-panels">Open Panels Calculator ➔</a>
+            </div>
+
+            <div class="tool-card">
+                <div>
+                    <div class="card-header-row">
+                        <span class="card-icon" style="display:inline-flex; align-items:center;"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/><line x1="6" y1="11" x2="6" y2="13"/><line x1="14" y1="11" x2="14" y2="13"/></svg></span>
+                        <h3 class="card-title">Battery Runtime Calculator</h3>
+                    </div>
+                    <p class="card-brief">Precise engineering tool for battery capacity sizing, discharge monitoring, and safe DoD levels.</p>
+                    <p class="card-desc">Your specialized field companion to evaluate and monitor battery bank performance for solar systems and electrical appliances accurately.</p>
+                    
+                    <div class="card-features-title">Key Features:</div>
+                    <ul class="card-features">
+                        <li>Usable Capacity Calculation: Precise Ah and kWh capacity sizing for Lithium and Lead-Acid batteries.</li>
+                        <li>Safe DoD Management: Protects batteries from deep discharge ensuring optimal lifespan.</li>
+                        <li>Runtime Estimator: Calculates remaining runtime for connected loads based on actual consumption.</li>
+                        <li>Offline Capability: Instant calculations in remote locations with a fast bilingual interface.</li>
+                    </ul>
+                </div>
+                <a href="javascript:void(0)" onclick="openApp('https://battery.solartoolspro.com')" class="card-btn btn-battery">Open Battery Calculator ➔</a>
+            </div>
+
+        </div>
+
+        <section class="guide-section">
+            <div class="section-header">
+                <h2>📘 Quick Solar Design Guide</h2>
+                <p>Concise engineering fundamentals to help you choose the right capacities and components before installation</p>
+            </div>
+            <div class="guide-grid">
+                <div class="guide-card">
+                    <h3>1. How to Size Your Battery Bank?</h3>
+                    <p>Divide your actual overnight energy consumption by the safe Depth of Discharge (DoD): typically 80%–90% for Lithium (LiFePO4) and 50% for Lead-Acid/Gel batteries to preserve cycle life and prevent premature degradation.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>2. Choosing 12V vs. 24V vs. 48V</h3>
+                    <p>12V fits small loads (up to 1000W), 24V suits medium systems (1500W–3000W), while larger residential and commercial setups (3500W+) require 48V to cut DC current, cable thickness, and thermal losses.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>3. How to Calculate Solar Panel Count?</h3>
+                    <p>Multiply daily energy to replenish (Wh) by a loss factor (1.20–1.25), divide by local Peak Sun Hours (typically 5–5.5h), and verify total array Voc stays safely within your MPPT controller limits.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>4. Protecting Batteries from AC Chargers</h3>
+                    <p>Setting grid or generator charging current above safe C-rate limits (0.2C for Lead-Acid, 0.5C for Lithium) causes overheating and faster wear. Always match charger amps to your real bank capacity.</p>
+                </div>
+            </div>
+            <div class="guide-links">
+                <a href="https://blog.solartoolspro.com/articles/1796405035289.html" target="_blank" rel="noopener">📖 Why Your Solar System Shuts Off Before Dawn</a>
+                <a href="https://blog.solartoolspro.com/articles/1796427611387.html" target="_blank" rel="noopener">📖 Partial Shading & Hot Spots in Solar Panels</a>
+            </div>
+        </section>
+
+        <div class="blog-cta-banner">
+            <h3>📚 Looking for Engineering Articles & Guides?</h3>
+            <p>Visit our official blog to explore the latest technical explanations, news, and guides.</p>
+            <a href="https://blog.solartoolspro.com" target="_blank" class="blog-cta-btn">
+                ⚡ Browse Solar Blog 🧾
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-nav">
+            <a href="privacy.html?lang=en">Privacy Policy</a> |
+            <a href="about.html?lang=en">About Us</a> |
+            <a href="contact.html?lang=en">Contact Us</a>
+        </div>
+        <p>All Rights Reserved &copy; 2026 for Solar Tools Pro</p>
+        <div class="footer-links">
+            <a onclick="openApp('https://calc.solartoolspro.com')">Smart Calculator</a> |
+            <a onclick="openApp('https://panels.solartoolspro.com')">Panels Calculator</a> |
+            <a onclick="openApp('https://battery.solartoolspro.com')">Battery Calculator</a>
+        </div>
+    </footer>
+
+    <script>
+        localStorage.setItem('stp_main_lang', 'en');
+        localStorage.setItem('solar_app_lang', 'en');
+
+        function switchToArabic() {
+            localStorage.setItem('stp_main_lang', 'ar');
+            localStorage.setItem('solar_app_lang', 'ar');
+            window.location.href = 'index.html';
+        }
+
+        function openApp(baseUrl) {
+            window.open(baseUrl + '?lang=en', '_blank');
+        }
+    </script>
+</body>
+</html>
