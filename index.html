@@ -366,6 +366,56 @@
         .footer-links a:hover {
             color: #10b981;
         }
+
+        .guide-section {
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+        }
+        .guide-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 18px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+        }
+        .guide-card h3 {
+            font-size: 15.5px;
+            color: #38bdf8;
+            margin: 0 0 8px 0;
+            font-weight: 800;
+        }
+        .guide-card p {
+            font-size: 13.5px;
+            color: #e2e8f0;
+            margin: 0;
+            line-height: 1.7;
+        }
+        .guide-links {
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+        .guide-links a {
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+        .guide-links a:hover {
+            background: rgba(16, 185, 129, 0.2);
+        }
     </style>
     <meta name="google-adsense-account" content="ca-pub-9780551626385647">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9780551626385647" crossorigin="anonymous"></script>
@@ -457,6 +507,37 @@
 
         </div>
 
+
+        <!-- دليل هندسي مختصر وأسئلة شائعة لرفع القيمة المعرفية للصفحة -->
+        <section class="guide-section">
+            <div class="section-header">
+                <h2 data-i18n="guideTitle">📘 دليل التصميم الشمسي السريع</h2>
+                <p data-i18n="guideSub">أسس هندسية مختصرة تساعدك على اختيار السعات والمكونات الصحيحة قبل الشراء أو التركيب</p>
+            </div>
+            <div class="guide-grid">
+                <div class="guide-card">
+                    <h3 data-i18n="g1Title">1. كيف تحسب سعة البطارية الصحيحة؟</h3>
+                    <p data-i18n="g1Desc">تُحسب السعة بناءً على استهلاكك الليلي الفعلي مقسوماً على عمق التفريغ الآمن (DoD): نعتمد عادةً 80%–90% لبطاريات الليثيوم، و50% فقط لبطاريات الرصاص والجل للحفاظ على عمرها الافتراضي ومنع التلف المبكر.</p>
+                </div>
+                <div class="guide-card">
+                    <h3 data-i18n="g2Title">2. متى تختار نظام 12V أو 24V أو 48V؟</h3>
+                    <p data-i18n="g2Desc">يناسب نظام 12V الأحمال الصغيرة (حتى 1000W)، بينما يُفضّل 24V للأحمال المتوسطة (1500W–3000W). أما الأحمال المنزلية الكبيرة والتجارية (3500W فأعلى) فتتطلب 48V لتقليل التيار وسماكة الكابلات وفواقد الحرارة.</p>
+                </div>
+                <div class="guide-card">
+                    <h3 data-i18n="g3Title">3. كيف تحدد عدد الألواح الشمسية؟</h3>
+                    <p data-i18n="g3Desc">اضرب الطاقة اليومية المطلوب تعويضها (Wh) في معامل الفواقد (1.20–1.25)، ثم اقسم الناتج على ساعات ذروة الشمس الفعّالة في منطقتك (غالباً 5 إلى 5.5 ساعات)، وتأكد من توافق جهد الألواح (Voc) مع حدود منظم MPPT.</p>
+                </div>
+                <div class="guide-card">
+                    <h3 data-i18n="g4Title">4. حماية البطارية من شاحن الشبكة (AC)</h3>
+                    <p data-i18n="g4Desc">ضبط تيار الشحن من الكهرباء أو المولد أعلى من الحد الآمن للبطارية (0.2C للرصاص أو 0.5C لليثيوم) يرفع حرارتها ويقصّر عمرها. احرص دائماً على مطابقة أمبير الشاحن مع السعة الفعلية لبنك البطاريات.</p>
+                </div>
+            </div>
+            <div class="guide-links">
+                <a href="https://blog.solartoolspro.com/articles/1796405035289.html" target="_blank" rel="noopener" data-i18n="gLink1">📖 لماذا تفصل منظومتك قبل الفجر؟ (دليل الحساب)</a>
+                <a href="https://blog.solartoolspro.com/articles/1796427611387.html" target="_blank" rel="noopener" data-i18n="gLink2">📖 التظليل الجزئي والنقاط الساخنة في الألواح</a>
+            </div>
+        </section>
+
         <!-- بنر الانتقال إلى مدونة المقالات الفرعية -->
         <div class="blog-cta-banner">
             <h3 data-i18n="blogCtaTitle">📚 هل تبحث عن المقالات والدراسات الهندسية؟</h3>
@@ -532,7 +613,19 @@
                 aboutUs: "نبذة عنا",
                 contactUs: "اتصل بنا",
                 copyright: "جميع الحقوق محفوظة © 2026 لأدوات الطاقة الشمسية الاحترافية",
-                fl1: "الحاسبة الذكية", fl2: "حاسبة الألواح", fl3: "حاسبة البطارية"
+                fl1: "الحاسبة الذكية", fl2: "حاسبة الألواح", fl3: "حاسبة البطارية",
+                guideTitle: "📘 دليل التصميم الشمسي السريع",
+                guideSub: "أسس هندسية مختصرة تساعدك على اختيار السعات والمكونات الصحيحة قبل الشراء أو التركيب",
+                g1Title: "1. كيف تحسب سعة البطارية الصحيحة؟",
+                g1Desc: "تُحسب السعة بناءً على استهلاكك الليلي الفعلي مقسوماً على عمق التفريغ الآمن (DoD): نعتمد عادةً 80%–90% لبطاريات الليثيوم، و50% فقط لبطاريات الرصاص والجل للحفاظ على عمرها الافتراضي ومنع التلف المبكر.",
+                g2Title: "2. متى تختار نظام 12V أو 24V أو 48V؟",
+                g2Desc: "يناسب نظام 12V الأحمال الصغيرة (حتى 1000W)، بينما يُفضّل 24V للأحمال المتوسطة (1500W–3000W). أما الأحمال المنزلية الكبيرة والتجارية (3500W فأعلى) فتتطلب 48V لتقليل التيار وسماكة الكابلات وفواقد الحرارة.",
+                g3Title: "3. كيف تحدد عدد الألواح الشمسية؟",
+                g3Desc: "اضرب الطاقة اليومية المطلوب تعويضها (Wh) في معامل الفواقد (1.20–1.25)، ثم اقسم الناتج على ساعات ذروة الشمس الفعّالة في منطقتك (غالباً 5 إلى 5.5 ساعات)، وتأكد من توافق جهد الألواح (Voc) مع حدود منظم MPPT.",
+                g4Title: "4. حماية البطارية من شاحن الشبكة (AC)",
+                g4Desc: "ضبط تيار الشحن من الكهرباء أو المولد أعلى من الحد الآمن للبطارية (0.2C للرصاص أو 0.5C لليثيوم) يرفع حرارتها ويقصّر عمرها. احرص دائماً على مطابقة أمبير الشاحن مع السعة الفعلية لبنك البطاريات.",
+                gLink1: "📖 لماذا تفصل منظومتك قبل الفجر؟ (دليل الحساب)",
+                gLink2: "📖 التظليل الجزئي والنقاط الساخنة في الألواح"
             },
             en: {
                 mainTitle: "Solar Tools Pro",
@@ -582,7 +675,19 @@
                 aboutUs: "About Us",
                 contactUs: "Contact Us",
                 copyright: "All Rights Reserved &copy; 2026 for Solar Tools Pro",
-                fl1: "Smart Calculator", fl2: "Panels Calculator", fl3: "Battery Calculator"
+                fl1: "Smart Calculator", fl2: "Panels Calculator", fl3: "Battery Calculator",
+                guideTitle: "📘 Quick Solar Design Guide",
+                guideSub: "Concise engineering fundamentals to help you choose the right capacities and components before installation",
+                g1Title: "1. How to Size Your Battery Bank?",
+                g1Desc: "Divide your actual overnight energy consumption by the safe Depth of Discharge (DoD): typically 80%–90% for Lithium (LiFePO4) and 50% for Lead-Acid/Gel batteries to preserve cycle life and prevent premature degradation.",
+                g2Title: "2. Choosing 12V vs. 24V vs. 48V",
+                g2Desc: "12V fits small loads (up to 1000W), 24V suits medium systems (1500W–3000W), while larger residential and commercial setups (3500W+) require 48V to cut DC current, cable thickness, and thermal losses.",
+                g3Title: "3. How to Calculate Solar Panel Count?",
+                g3Desc: "Multiply daily energy to replenish (Wh) by a loss factor (1.20–1.25), divide by local Peak Sun Hours (typically 5–5.5h), and verify total array Voc stays safely within your MPPT controller limits.",
+                g4Title: "4. Protecting Batteries from AC Chargers",
+                g4Desc: "Setting grid or generator charging current above safe C-rate limits (0.2C for Lead-Acid, 0.5C for Lithium) causes overheating and faster wear. Always match charger amps to your real bank capacity.",
+                gLink1: "📖 Why Your Solar System Shuts Off Before Dawn",
+                gLink2: "📖 Partial Shading & Hot Spots in Solar Panels"
             }
         };
 
