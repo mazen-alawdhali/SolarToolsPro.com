@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="contactTabTitle">اتصل بنا | أدوات الطاقة الشمسية الاحترافية</title>
+    <title>اتصل بنا | أدوات الطاقة الشمسية الاحترافية</title>
     <link rel="canonical" href="https://solartoolspro.com/contact.html">
 
     <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96">
@@ -18,25 +18,6 @@
         * { box-sizing: border-box; }
         body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #0f172a; color: #ffffff; margin: 0; padding: 0; line-height: 1.8; position: relative; }
         .container { max-width: 650px; margin: 30px auto; background: #1e293b; padding: 30px; border-radius: 16px; border: 1px solid #334155; }
-        
-        .lang-btn {
-            position: absolute;
-            top: 20px;
-            left: 20px;
-            background: rgba(15, 23, 42, 0.85);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            color: #ffffff;
-            padding: 6px 14px;
-            border-radius: 20px;
-            cursor: pointer;
-            font-size: 13px;
-            font-weight: bold;
-            backdrop-filter: blur(5px);
-            transition: 0.2s;
-            z-index: 10;
-        }
-        [dir="ltr"] .lang-btn { left: auto; right: 20px; }
-        .lang-btn:hover { background: rgba(255, 255, 255, 0.25); }
 
         .header-title-box {
             background: rgba(15, 23, 42, 0.65);
@@ -74,104 +55,42 @@
     </style>
 </head>
 <body>
-    <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
     <div class="container">
-        <a href="index.html" onclick="event.preventDefault(); try{window.close();}catch(e){} setTimeout(function(){if(!window.closed){if(window.history.length>1){window.history.back();}else{window.location.href='index.html';}}},120); return false;" class="back-btn" data-i18n="backBtn">➔ العودة للرئيسية</a>
+        <a href="index.html" onclick="event.preventDefault(); try{window.close();}catch(e){} setTimeout(function(){if(!window.closed){if(window.history.length>1){window.history.back();}else{window.location.href='index.html';}}},120); return false;" class="back-btn">➔ العودة للرئيسية</a>
         
         <div class="header-title-box">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            <h1 data-i18n="contactHeading">تواصل معنا</h1>
+            <h1>تواصل معنا</h1>
         </div>
 
-        <p data-i18n="contactIntro">يسعدنا تواصلكم معنا واستقبال استفساراتكم واقتراحاتكم لتطوير منصة أدوات الطاقة الشمسية الاحترافية:</p>
+        <p>يسعدنا تواصلكم معنا واستقبال استفساراتكم واقتراحاتكم لتطوير منصة أدوات الطاقة الشمسية الاحترافية:</p>
 
         <div class="contact-methods">
             <div class="row-top">
-                <a href="https://wa.me/message/BSOAV5RVXBNQP1" target="_blank" class="c-btn wa" data-i18n="waBtn">💬 واتساب مباشر</a>
-                <a href="https://www.facebook.com/share/1YF9n8KTFK/" target="_blank" class="c-btn fb" data-i18n="fbBtn">🌐 فيسبوك</a>
+                <a href="https://wa.me/message/BSOAV5RVXBNQP1" target="_blank" rel="noopener" class="c-btn wa">💬 واتساب مباشر</a>
+                <a href="https://www.facebook.com/share/1YF9n8KTFK/" target="_blank" rel="noopener" class="c-btn fb">🌐 فيسبوك</a>
             </div>
-            <a href="mailto:mazenalawdhali@gmail.com" class="c-btn email" data-i18n="emailBtn">✉️ البريد الإلكتروني</a>
+            <a href="mailto:mazenalawdhali@gmail.com" class="c-btn email">✉️ البريد الإلكتروني</a>
         </div>
 
         <form onsubmit="return false;">
-            <label data-i18n="formLabel">إرسال مقترح أو ملاحظة مباشرة:</label>
+            <label>إرسال مقترح أو ملاحظة مباشرة:</label>
             <input type="text" id="senderName" placeholder="اسمك (اختياري)">
             <textarea id="feedbackMsg" rows="5" placeholder="اكتب مقترحك أو الشكوى هنا..." required></textarea>
             
-            <button type="button" onclick="sendToEmail()" style="width: 100%; background: #0284c7;" data-i18n="sendBtn">إرسال عبر البريد الإلكتروني</button>
+            <button type="button" onclick="sendToEmail()" style="width: 100%; background: #0284c7;">إرسال عبر البريد الإلكتروني</button>
         </form>
     </div>
 
     <script>
-        const dict = {
-            ar: {
-                contactTabTitle: "اتصل بنا | أدوات الطاقة الشمسية الاحترافية",
-                backBtn: "➔ العودة للرئيسية",
-                contactHeading: "تواصل معنا",
-                contactIntro: "يسعدنا تواصلكم معنا واستقبال استفساراتكم واقتراحاتكم لتطوير منصة أدوات الطاقة الشمسية الاحترافية:",
-                waBtn: "💬 واتساب مباشر",
-                fbBtn: "🌐 فيسبوك",
-                emailBtn: "✉️ البريد الإلكتروني",
-                formLabel: "إرسال مقترح أو ملاحظة مباشرة:",
-                namePh: "اسمك (اختياري)",
-                msgPh: "اكتب مقترحك أو الشكوى هنا...",
-                sendBtn: "إرسال عبر البريد الإلكتروني",
-                alertEmpty: "يرجى كتابة نص الرسالة أولاً",
-                emailSubject: "مقترح/ملاحظة من"
-            },
-            en: {
-                contactTabTitle: "Contact Us | Solar Tools Pro",
-                backBtn: "➔ Back to Home",
-                contactHeading: "Contact Us",
-                contactIntro: "We welcome your inquiries and suggestions to improve the Solar Tools Pro platform:",
-                waBtn: "💬 Direct WhatsApp",
-                fbBtn: "🌐 Facebook",
-                emailBtn: "✉️ Direct Email",
-                formLabel: "Send Feedback or Note Directly:",
-                namePh: "Your Name (Optional)",
-                msgPh: "Type your feedback or suggestion here...",
-                sendBtn: "Send via Email",
-                alertEmpty: "Please enter your message first",
-                emailSubject: "Feedback/Note from"
-            }
-        };
-
-        let urlParams = new URLSearchParams(window.location.search); let langParam = urlParams.get('lang'); if(langParam) { localStorage.setItem('solar_app_lang', langParam); localStorage.setItem('stp_main_lang', langParam); } let currentLang = langParam || localStorage.getItem('solar_app_lang') || localStorage.getItem('stp_main_lang') || 'ar';
-
-        function toggleLang() {
-            currentLang = currentLang === 'ar' ? 'en' : 'ar';
-            localStorage.setItem('solar_app_lang', currentLang);
-            localStorage.setItem('stp_main_lang', currentLang);
-            applyLang();
-        }
-
-        function applyLang() {
-            const t = dict[currentLang];
-            document.documentElement.lang = currentLang;
-            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-            document.getElementById('langBtn').innerText = currentLang === 'ar' ? 'EN' : 'AR';
-            document.title = t.contactTabTitle;
-
-            document.getElementById('senderName').placeholder = t.namePh;
-            document.getElementById('feedbackMsg').placeholder = t.msgPh;
-
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if(t[key]) el.innerHTML = t[key];
-            });
-        }
-
         function sendToEmail() {
-            const t = dict[currentLang];
-            const name = document.getElementById('senderName').value || (currentLang === 'ar' ? 'زائر' : 'Visitor');
-            const msg = document.getElementById('feedbackMsg').value;
-            if(!msg) { alert(t.alertEmpty); return; }
-            const subject = encodeURIComponent(`${t.emailSubject} ${name} - Solar Tools Pro`);
+            const name = document.getElementById('senderName').value || 'زائر';
+            const msg = document.getElementById('feedbackMsg').value.trim();
+            if (!msg) { alert('يرجى كتابة نص الرسالة أولاً'); return; }
+            const subject = encodeURIComponent(`مقترح/ملاحظة من ${name} - Solar Tools Pro`);
             const body = encodeURIComponent(msg);
             window.location.href = `mailto:mazenalawdhali@gmail.com?subject=${subject}&body=${body}`;
         }
-
-        applyLang();
     </script>
 </body>
 </html>

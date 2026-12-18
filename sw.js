@@ -1,8 +1,7 @@
-const CACHE_NAME = 'solartools-home-v8';
+const CACHE_NAME = 'solartools-home-v9';
 const assetsToCache = [
     './',
     './index.html',
-    './en.html',
     './site.webmanifest',
     './header_balanced_sky_600w.webp',
     './preview_v2.png'
