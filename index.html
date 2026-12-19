@@ -33,9 +33,6 @@
       "url": "https://solartoolspro.com/",
       "description": "المنصة الهندسية المتكاملة لحساب وتصميم منظومات الطاقة الشمسية وأدوات البطاريات والألواح.",
       "inLanguage": "ar",
-      "sameAs": [
-        "https://blog.solartoolspro.com/"
-      ],
       "author": {
         "@type": "Person",
         "name": "مازن العوذلي"
@@ -404,6 +401,84 @@
         .guide-links a:hover {
             background: rgba(16, 185, 129, 0.2);
         }
+
+        .latest-articles-section {
+            margin-top: 32px;
+            margin-bottom: 10px;
+        }
+        .latest-articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+        .latest-article-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .latest-article-card:hover {
+            transform: translateY(-3px);
+            border-color: #10b981;
+        }
+        .latest-article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+        .latest-article-cat {
+            background: rgba(16, 185, 129, 0.12);
+            color: #34d399;
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 3px 8px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11.5px;
+        }
+        .latest-article-card h3 {
+            font-size: 15.5px;
+            color: #ffffff;
+            margin: 0 0 8px 0;
+            font-weight: 800;
+            line-height: 1.5;
+        }
+        .latest-article-card h3 a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .latest-article-card h3 a:hover {
+            color: #34d399;
+        }
+        .latest-article-card p {
+            font-size: 13px;
+            color: #cbd5e1;
+            margin: 0 0 14px 0;
+            line-height: 1.6;
+        }
+        .latest-article-link {
+            color: #34d399;
+            font-size: 13px;
+            font-weight: 800;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin-top: auto;
+        }
+        .latest-article-link:hover {
+            color: #10b981;
+        }
     </style>
     <meta name="google-adsense-account" content="ca-pub-9780551626385647">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9780551626385647" crossorigin="anonymous"></script>
@@ -448,7 +523,7 @@
                         <li data-i18n="c1f7">واجهة ثنائية اللغة: دعم كامل للغتين العربية والإنجليزية بمرونة عالية.</li>
                     </ul>
                 </div>
-                <a href="https://calc.solartoolspro.com/?lang=ar" target="_blank" rel="noopener" class="card-btn btn-calc" data-i18n="c1Btn">دخول حاسبة الطاقة ←</a>
+                <a href="https://calc.solartoolspro.com/?lang=ar" target="_blank" rel="noopener" class="card-btn btn-calc" data-i18n="c1Btn">دخول الحاسبة الذكية ←</a>
             </div>
 
             <div class="tool-card">
@@ -520,17 +595,82 @@
                 </div>
             </div>
             <div class="guide-links">
-                <a href="https://blog.solartoolspro.com/articles/1796405035289.html" target="_blank" rel="noopener" data-i18n="gLink1">📖 لماذا تفصل منظومتك قبل الفجر؟ (دليل الحساب)</a>
-                <a href="https://blog.solartoolspro.com/articles/1796427611387.html" target="_blank" rel="noopener" data-i18n="gLink2">📖 التظليل الجزئي والنقاط الساخنة في الألواح</a>
+                <a href="/blog/articles/1796405035289.html" data-i18n="gLink1">📖 لماذا تفصل منظومتك قبل الفجر؟ (دليل الحساب)</a>
+                <a href="/blog/articles/1796427611387.html" data-i18n="gLink2">📖 التظليل الجزئي والنقاط الساخنة في الألواح</a>
+            </div>
+        </section>
+
+        <!-- أحدث المقالات الهندسية والتقنية (محتوى ثابت داخل النطاق الرئيسي لمحركات البحث وAdSense) -->
+        <section class="latest-articles-section">
+            <div class="section-header">
+                <h2>📚 أحدث المقالات الهندسية والتقنية</h2>
+                <p>شروحات عملية موثوقة في الطاقة الشمسية، بطاريات الليثيوم، منظمات MPPT، والتقنية الحديثة</p>
+            </div>
+            <div class="latest-articles-grid">
+                                <article class="latest-article-card">
+                    <div>
+                        <div class="latest-article-meta">
+                            <span class="latest-article-cat">☀️ الطاقة الشمسية والبديلة</span>
+                            <span>📅 19 ديسمبر 2026</span>
+                        </div>
+                        <h3><a href="/blog/articles/1797708670309.html">بطاريات الصوديوم-أيون مقابل الليثيوم: مقارنة علمية لتخزين الطاقة الشمسية</a></h3>
+                        <p>مقارنة فنية دقيقة بين بطاريات الصوديوم-أيون (Na-ion) وبطاريات فوسفات حديد الليثيوم (LiFePO4) في منظومات الطاقة الشمسية من حيث كثافة الطاقة، وعمر الدورات، والأداء في البرد القارس، والأمان الحراري، وتكلفة الدورة الفعلية لكل كيلوواط-ساعة.</p>
+                    </div>
+                    <a href="/blog/articles/1797708670309.html" class="latest-article-link">اقرأ المقال كاملاً ←</a>
+                </article>
+                <article class="latest-article-card">
+                    <div>
+                        <div class="latest-article-meta">
+                            <span class="latest-article-cat">📱 الهواتف الذكية</span>
+                            <span>📅 19 ديسمبر 2026</span>
+                        </div>
+                        <h3><a href="/blog/articles/1797708609109.html">ثورة البطاريات العملاقة في الهواتف الذكية: كيف كسرت تقنية السيليكون-كربون حاجز 10,000 مللي أمبير؟</a></h3>
+                        <p>اكتشف التقنية الكيميائية وراء قفزة بطاريات الهواتف في نهاية 2026 نحو سعات 10,000 إلى 14,000 مللي أمبير دون زيادة السماكة، ومقارنة السيليكون-كربون (Si-C) ببطاريات الجرافيت التقليدية، مع أبرز الأجهزة الجديدة مثل Honor X90 Pro Max وVivo Y600 Pro.</p>
+                    </div>
+                    <a href="/blog/articles/1797708609109.html" class="latest-article-link">اقرأ المقال كاملاً ←</a>
+                </article>
+                <article class="latest-article-card">
+                    <div>
+                        <div class="latest-article-meta">
+                            <span class="latest-article-cat">💻 الحواسيب والتقنية</span>
+                            <span>📅 19 ديسمبر 2026</span>
+                        </div>
+                        <h3><a href="/blog/articles/1797708434363.html">ثورة الذاكرة الموحدة في حواسيب الذكاء الاصطناعي</a></h3>
+                        <p>تعرّف على معمارية شريحة إنفيديا الجديدة RTX Spark N1X التي تدمج أنوية Arm ورسوميات Blackwell بذاكرة موحدة تصل إلى 128 جيجابايت لتشغيل النماذج اللغوية الضخمة محلياً، مع معادلات استهلاك الذاكرة وسرعة توليد الرموز وأبرز تحديات المحاكاة على ويندوز.</p>
+                    </div>
+                    <a href="/blog/articles/1797708434363.html" class="latest-article-link">اقرأ المقال كاملاً ←</a>
+                </article>
+                <article class="latest-article-card">
+                    <div>
+                        <div class="latest-article-meta">
+                            <span class="latest-article-cat">☀️ الطاقة الشمسية والبديلة</span>
+                            <span>📅 18 ديسمبر 2026</span>
+                        </div>
+                        <h3><a href="/blog/articles/1797609221884.html">مراحل الشحن الثلاثية لبطاريات الجل والأنبوبية: مرجع علمي لضبط الجهود وتعويض الحرارة</a></h3>
+                        <p>تعرّف على فيزياء مراحل الشحن الثلاثية (Bulk وAbsorption وFloat) ومرحلة المعادلة (Equalize) في بطاريات الجل (GEL) والبطاريات الأنبوبية (OPzS)، مع القيم القياسية للجهود ومعادلة تعويض درجة الحرارة لحماية الألواح من التكلس والجفاف.</p>
+                    </div>
+                    <a href="/blog/articles/1797609221884.html" class="latest-article-link">اقرأ المقال كاملاً ←</a>
+                </article>
+                <article class="latest-article-card">
+                    <div>
+                        <div class="latest-article-meta">
+                            <span class="latest-article-cat">☀️ الطاقة الشمسية والبديلة</span>
+                            <span>📅 14 ديسمبر 2026</span>
+                        </div>
+                        <h3><a href="/blog/articles/1797273765693.html">الألواح الشمسية ثنائية الوجه (Bifacial Solar Panels): متى تزيد إنتاجيتك فعلاً وكيف تصمم لها؟</a></h3>
+                        <p>دليل هندسي شامل حول الألواح الشمسية ثنائية الوجه (Bifacial)؛ تعرّف على آلية توليد الطاقة من الوجه الخلفي، شروط الارتفاع ونوع السطح العاكس، وحساب زيادة التيار لحماية منظم الشحن MPPT.</p>
+                    </div>
+                    <a href="/blog/articles/1797273765693.html" class="latest-article-link">اقرأ المقال كاملاً ←</a>
+                </article>
             </div>
         </section>
 
         <!-- بنر الانتقال إلى مدونة المقالات الفرعية -->
         <div class="blog-cta-banner">
             <h3 data-i18n="blogCtaTitle">📚 هل تبحث عن المقالات والدراسات الهندسية؟</h3>
-            <p data-i18n="blogCtaSub">تفضل بزيارة مدونتنا الرسمية للاطلاع على أحدث الشروحات والأخبار والمقالات </p>
-            <a href="https://blog.solartoolspro.com" target="_blank" rel="noopener" class="blog-cta-btn" data-i18n="blogCtaBtn">
-                ⚡ تصفح مدونة الطاقة الشمسية 🧾
+            <p data-i18n="blogCtaSub">تصفّح أرشيف المدونة الكامل داخل المنصة من المقالات الهندسية والتقنية الجاهزة للقراءة</p>
+            <a href="/blog/" class="blog-cta-btn" data-i18n="blogCtaBtn">
+                📚 تصفح جميع المقالات ←
             </a>
         </div>
 
@@ -538,13 +678,14 @@
 
     <footer>
         <div class="footer-nav">
-            <a href="privacy.html" data-i18n="privacyPolicy">سياسة الخصوصية</a> |
+            <a href="/blog/">المدونة</a> |
+            <a href="privacy.html">سياسة الخصوصية</a> |
             <a href="about.html" data-i18n="aboutUs">نبذة عنا</a> |
             <a href="contact.html" data-i18n="contactUs">اتصل بنا</a>
         </div>
         <p data-i18n="copyright">جميع الحقوق محفوظة &copy; 2026 لأدوات الطاقة الشمسية الاحترافية</p>
         <div class="footer-links">
-            <a href="https://calc.solartoolspro.com/?lang=ar" target="_blank" rel="noopener" data-i18n="fl1">حاسبة الطاقة</a> |
+            <a href="https://calc.solartoolspro.com/?lang=ar" target="_blank" rel="noopener" data-i18n="fl1">الحاسبة الذكية</a> |
             <a href="https://panels.solartoolspro.com/?lang=ar" target="_blank" rel="noopener" data-i18n="fl2">حاسبة الألواح</a> |
             <a href="https://battery.solartoolspro.com/?lang=ar" target="_blank" rel="noopener" data-i18n="fl3">حاسبة البطارية</a>
         </div>
