@@ -1,4 +1,4 @@
-const CACHE_NAME = 'solartools-home-v10';
+const CACHE_NAME = 'solartools-home-v11';
 const assetsToCache = [
     './',
     './index.html',
