@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.solartoolspro.blog.twa",
-        "sha256_cert_fingerprints": ["F9:55:E5:02:8B:C4:23:F4:02:F1:F2:9C:ED:3B:76:F6:BF:1F:98:85:62:C6:44:FE:BA:C4:AF:2B:BF:C4:61:79"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.solartoolspro.blog.twa",
+      "sha256_cert_fingerprints": [
+        "F9:55:E5:02:8B:C4:23:F4:02:F1:F2:9C:ED:3B:76:F6:BF:1F:98:85:62:C6:44:FE:BA:C4:AF:2B:BF:C4:61:79"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.solartoolspro.twa",
+      "sha256_cert_fingerprints": [
+        "84:66:20:1C:7A:0F:E5:B7:CF:59:42:AA:FD:7A:E7:F6:08:7E:B3:9B:48:E7:E4:72:A7:2F:75:97:46:5F:11:07"
+      ]
+    }
+  }
+]
