@@ -1884,7 +1884,7 @@
                         })
                     });
 
-                    if (!res.ok) throw new Error(`فشل رفع الصورة ${file.name}`);
+                    if (!res.ok) { const e = await res.json().catch(() => ({})); throw new Error(`فشل رفع الصورة ${file.name} (${res.status}: ${e.message || 'بدون تفاصيل'})`); }
 
                     const rawImageUrl = `https://raw.githubusercontent.com/${repoOwner}/${repoName}/main/${fileName}`;
                     
